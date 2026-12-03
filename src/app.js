@@ -2,7 +2,7 @@ const PEOPLE = [
   {n:'Leandro', r:'Zelador', g:'m', c:'#032f6c'},
   {n:'Guto', r:'Manutenção', g:'m', c:'#1f7a8c'},
   {n:'Cícero', r:'Limpeza', g:'l', c:'#a35b1d'},
-  {n:'Valdirene', r:'Limpeza', g:'l', c:'#8a3d7a'},
+  {n:'Edvalda', r:'Limpeza', g:'l', c:'#8a3d7a'},
   {n:'Alessandra', r:'Limpeza', g:'l', c:'#3f8a4e'}
 ];
 const MONTHS = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
@@ -38,7 +38,7 @@ function avatar(p){return '<span class="av" style="background:'+p.c+'">'+p.n[0]+
 if($('team'))$('team').innerHTML = PEOPLE.map(p=>'<div class="card person">'+avatar(p)+'<div><b>'+p.n+'</b><span>'+p.r+'</span></div></div>').join('');
 
 /* rotation table (derived from Option 2 weekend duty, weeks 0..5 are not all plain, so use fixed cycle) */
-const ROT=[['1','Cícero','Alessandra','Leandro','Guto'],['2','Alessandra','Valdirene','Guto','Leandro'],['3','Valdirene','Cícero','Leandro','Guto'],['4','Cícero','Alessandra','Guto','Leandro'],['5','Alessandra','Valdirene','Leandro','Guto'],['6','Valdirene','Cícero','Guto','Leandro']];
+const ROT=[['1','Cícero','Alessandra','Leandro','Guto'],['2','Alessandra','Edvalda','Guto','Leandro'],['3','Edvalda','Cícero','Leandro','Guto'],['4','Cícero','Alessandra','Guto','Leandro'],['5','Alessandra','Edvalda','Leandro','Guto'],['6','Edvalda','Cícero','Guto','Leandro']];
 if($('rotbody'))$('rotbody').innerHTML = ROT.map(r=>'<tr>'+r.map((c,i)=>'<td'+(i===0?' style="font-weight:700"':'')+'>'+c+'</td>').join('')+'</tr>').join('');
 
 /* explorer */
